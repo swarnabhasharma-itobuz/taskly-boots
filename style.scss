@@ -1,0 +1,75 @@
+body{
+    background-color: #f4f5fa;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    nav{
+        .drawer-body{
+            justify-content: space-between;
+        }
+    }
+    .heading{
+        h1{
+            color: black;
+        }
+        p{
+            color: #595c5f;
+        }
+    }
+    .card{
+        background-color: white;
+        border: none;
+        h2{
+            color: #4f46e5;
+        }
+        p{
+            color: #595c5f;
+        }
+        h4{
+            color: black;
+            display: flex;
+            justify-content: space-between;
+            font-size: large;
+        }
+    }
+    .tasks{
+        h3{
+            color: black;
+            display: flex;
+            justify-content: space-between;
+            font-size: larger;
+        }
+        .card-footer{
+            background-color: white;
+            color: #595c5f;
+            display: flex;
+            justify-content: space-between;
+        }
+        .to-do{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .prog{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .done{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            .card{
+                opacity: 0.6;
+                .card-body{
+                    .card-title{
+                        text-decoration: line-through;
+                        .badge{
+                            text-decoration: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

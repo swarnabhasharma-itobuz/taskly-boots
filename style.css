@@ -1,0 +1,67 @@
+body {
+  background-color: #f4f5fa;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+body nav .drawer-body {
+  justify-content: space-between;
+}
+body .heading h1 {
+  color: black;
+}
+body .heading p {
+  color: #595c5f;
+}
+body .card {
+  background-color: white;
+  border: none;
+}
+body .card h2 {
+  color: #4f46e5;
+}
+body .card p {
+  color: #595c5f;
+}
+body .card h4 {
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  font-size: large;
+}
+body .tasks h3 {
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  font-size: larger;
+}
+body .tasks .card-footer {
+  background-color: white;
+  color: #595c5f;
+  display: flex;
+  justify-content: space-between;
+}
+body .tasks .to-do {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body .tasks .prog {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body .tasks .done {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body .tasks .done .card {
+  opacity: 0.6;
+}
+body .tasks .done .card .card-body .card-title {
+  text-decoration: line-through;
+}
+body .tasks .done .card .card-body .card-title .badge {
+  text-decoration: none;
+}/*# sourceMappingURL=style.css.map */
